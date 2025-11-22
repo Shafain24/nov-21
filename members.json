@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "name": "Ali Khan",
+    "borrowedBooks": [
+      {
+        "bookId": 1,
+        "borrowDate": "2025-11-01T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Omar Farooq",
+    "borrowedBooks": []
+  },
+  {
+    "id": 4,
+    "name": "Shafain",
+    "email": "shafain@example.com",
+    "membershipDate": "2025-11-22T10:55:52.773Z",
+    "borrowedBooks": []
+  }
+]

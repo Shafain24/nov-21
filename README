@@ -1,0 +1,121 @@
+Project Overview
+
+This project is a simple Library Management API built using Node.js and Express. It handles books, members, borrowing, returning, and overdue checks. All data is saved inside books.json and members.json instead of a real database.
+
+To start the project:
+
+Install packages using: npm install
+
+Start the server using: npm start
+
+The API runs at: http://localhost:5000
+============================================================
+
+1. Books APIs
+Get All Books
+
+This shows every book stored in the system.
+Example URL:
+http://localhost:5000/books
+
+Get Book by ID
+
+This returns a single book based on its ID.
+Example URL:
+http://localhost:5000/books/1
+
+Add a New Book
+
+Send book details in the body (title, author, copies, etc.).
+Example URL:
+http://localhost:5000/books
+
+(method: POST)
+
+Update a Book
+
+Updates any field of a specific book.
+Example URL:
+http://localhost:5000/books/2
+
+(method: PUT)
+
+Delete a Book
+
+Removes a book from the system.
+Example URL:
+http://localhost:5000/books/3
+
+(method: DELETE)
+
+Search Books
+
+Search by title or author.
+Example URL:
+http://localhost:5000/books/search?title=Karachi
+
+or
+http://localhost:5000/books/search?author=Adiga
+==========================================================
+
+2. Members APIs
+Get All Members
+
+Shows every member in the system.
+Example URL:
+http://localhost:5000/members
+
+Get Member by ID
+
+Shows details of a single member.
+Example URL:
+http://localhost:5000/members/1
+
+Add a Member
+
+Send name and email in the request body.
+Example URL:
+http://localhost:5000/members
+
+(method: POST)
+
+Update a Member
+
+Updates member info.
+Example URL:
+http://localhost:5000/members/2
+
+(method: PUT)
+
+Delete a Member
+
+Removes a member.
+Example URL:
+http://localhost:5000/members/3
+
+(method: DELETE)
+===================================================================
+
+3. Borrow & Return APIs
+Borrow a Book
+
+A member borrows a book if it exists and copies are available.
+Example URL:
+http://localhost:5000/members/2/borrow/1
+
+(member 2 borrows book 1)
+
+Return a Book
+
+Member returns a previously borrowed book.
+Example URL:
+http://localhost:5000/members/2/return/1
+
+===========================================================
+
+4. Overdue Books API
+Get Overdue Books
+
+Shows books borrowed for more than 7 days.
+Example URL:
+http://localhost:5000/members/overdue

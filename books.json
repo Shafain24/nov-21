@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "The White Tiger",
+    "author": "Aravind Adiga",
+    "publishedYear": 2008,
+    "genre": "Fiction",
+    "copies": 2,
+    "available": true
+  },
+  {
+    "id": 2,
+    "title": "Pakistan: A Hard Country",
+    "author": "Anatol Lieven",
+    "publishedYear": 2011,
+    "genre": "History",
+    "copies": 0,
+    "available": false
+  },
+  {
+    "id": 3,
+    "title": "Karachi: Ordered Disorder",
+    "author": "François Gautier",
+    "publishedYear": 2010,
+    "genre": "Non-fiction",
+    "copies": 3,
+    "available": true
+  }
+]
